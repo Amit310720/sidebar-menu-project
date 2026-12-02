@@ -129,3 +129,14 @@
 #check:checked ~ .btn_one i {
   opacity: 0;
 }
+
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  .main_box {
+    background-position: center;
+    background-size: cover;
+  }
+}
